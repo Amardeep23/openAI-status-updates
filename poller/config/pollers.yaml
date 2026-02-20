@@ -1,0 +1,8 @@
+redis_url: "redis://localhost:6379"
+pollers:
+  openai_status:
+    enabled: true
+    feed_url: "https://status.openai.com/feed.rss"
+    queue_key: "rss:openai_status"
+    poll_interval_seconds: 300
+    source: "openai_status"

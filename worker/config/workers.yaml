@@ -1,0 +1,8 @@
+redis_url: "redis://localhost:6379"
+workers:
+  - queue_key: "rss:openai_status"
+    concurrency: 3
+    handler: "openai"
+  - queue_key: "rss:claude_status"
+    concurrency: 2
+    handler: "claude"
